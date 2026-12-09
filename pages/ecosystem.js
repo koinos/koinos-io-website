@@ -41,6 +41,15 @@ const ecosystemProjects = [
     ],
   },
   {
+    name: "A Few Pools",
+    description: "A Few Pools is a live, non-custodial Koinos mainnet DEX and swap aggregator, with its own liquidity pools, best-price routing across its pools and KoinDX, escrow swaps, and Rebalance and Baskets tools for holding a mix of tokens.",
+    icon: "/images/pages/ecosystem/afewpools.svg",
+    links: [
+      { label: "Website", url: "https://afewpools.com/" },
+      { label: "GitHub", url: "https://github.com/bawcejawn/A-Few-Pools" },
+    ],
+  },
+  {
     name: "Kollection",
     sourceCodeStatus: "partial",
     description: "Kollection is an open-source NFT marketplace for creating, discovering, and trading digital assets on Koinos.",
